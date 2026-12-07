@@ -1,5 +1,44 @@
 [
   {
+    "id": "https___www_ets2world_com_realistic_tire_wear_plugin_v0_3_4_ets2_",
+    "name": "Realistic Tire Wear Plugin V0 3 4 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.61",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/f637ebj0p0de/ets2-tire-wear.zip.html",
+    "modsfileUrl": "https://modsfile.com/f637ebj0p0de/ets2-tire-wear.zip.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/Realistic-Tire-Wear-Plugin-v0.3.4-ETS2-2.jpeg",
+    "description": "Realistic Tire Wear Plugin v0.3.4 ETS2\n\nVisual tread wear in 8 progressive levels (0% → 100%)Only the tread wears – sidewalls, lettering and rims stay intactApplies only to your own vehicles (traffic keeps new tires)Realistic tire blowouts (from 60% wear) with notice, sounds and shredded tireSteering pull / drag effect + speed limitation after blowoutForce Feedback support (tested on Logitech G923)Configurable via INI + in-game menu (Shift+F12)No game files modified – works purely in memoryRepair by replacing tires at service stationsWorks on both ATS and ETS2 with the same files\n\nChanges in v0.3.4: Mod Hub update notice now shows the current shortcut used to open the plugin menu (default: Shift+F12)\n\nCompatibility:ATS & ETS2 1.61 / 1.62Windows 10/11 64-bit + DirectX 11Base game + offic...",
+    "sourceUrl": "https://www.ets2world.com/realistic-tire-wear-plugin-v0-3-4-ets2/",
+    "timestamp": "2026-12-07T06:56:12Z"
+  },
+  {
+    "id": "https___www_ets2world_com_mercedes_benz_actros_mp4_tuning_headlights_v1_0_ets2_",
+    "name": "Mercedes Benz Actros Mp4 Tuning Headlights V1 0 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.62",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/382me37p4r2s/Mercedes-Benz_Actros_MP4_Tuning_Headlights.zip.html",
+    "modsfileUrl": "https://modsfile.com/382me37p4r2s/Mercedes-Benz_Actros_MP4_Tuning_Headlights.zip.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/Mercedes-Benz-Actros-MP4-Tuning-Headlights-v1.0-ETS2.jpeg",
+    "description": "Mercedes-Benz Actros MP4 Tuning Headlights v1.0 ETS2\n\nRework HeadLights for Actros 2014The Pack include 2 versions of Headlights with White And Amber DRL And BlinkersThe Headlights have Slot for Adding Extra Parts",
+    "sourceUrl": "https://www.ets2world.com/mercedes-benz-actros-mp4-tuning-headlights-v1-0-ets2/",
+    "timestamp": "2026-12-07T06:56:14Z"
+  },
+  {
+    "id": "https___www_ets2world_com_interior_light_emblems_and_addons_pack_v26_12_ets2_",
+    "name": "Interior Light Emblems And Addons Pack V26 12 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.62",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/43c843g55q2j/UNPACK_Interior_Light___Emblems_v26.12.rar.html",
+    "modsfileUrl": "https://modsfile.com/43c843g55q2j/UNPACK_Interior_Light___Emblems_v26.12.rar.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/Interior-Light-Emblems-and-Addons-Pack-v26.12-ETS2-1.jpeg",
+    "description": "Interior Light & Emblems and Addons Pack v26.12 ETS2\n\nLast update note v26.12Added support for 1.62Added support for the dedicated interior light keybind (Options > Keys & Buttons > Vehicle > Interior Lights)Added 3 new emblems\n\nSerbian FlagInverness Caledonian Thistle FCClub Universidad de ChileFC NantesKujou & Saunders TransportHibernian FC\n\nDescription:Custom Emblems & Custom LED Emblems for all SCS trucks and various popular custom trucks. It is fully standalone, nothing is replaced.\n\nAdd-onsFlashing Lights & Christmas EmblemsActivate the interior light via the beacon keyActivate the interior light via the parking light switch",
+    "sourceUrl": "https://www.ets2world.com/interior-light-emblems-and-addons-pack-v26-12-ets2/",
+    "timestamp": "2026-12-07T06:56:17Z"
+  },
+  {
     "id": "https___www_ets2world_com_improved_all_american_ats_trucks_1_62_3_ets2_",
     "name": "Improved All American Ats Trucks 1 62 3 Ets2",
     "category": "ETS2 Mod",
