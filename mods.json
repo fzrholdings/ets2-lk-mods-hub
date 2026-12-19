@@ -1,5 +1,57 @@
 [
   {
+    "id": "https___www_ets2world_com_icrf_reworked_map_v1_62_ets2_",
+    "name": "Icrf Reworked Map V1 62 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.62",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/lv427ymf0krd/ICRF_Reworked_Map_For_1.62.rar.html",
+    "modsfileUrl": "https://modsfile.com/lv427ymf0krd/ICRF_Reworked_Map_For_1.62.rar.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/ICRF-Reworked-Map-v1.62-ETS2-1.jpg",
+    "description": "ICRF Reworked Map v1.62 ETS2\n\nThe ICRF map embraces a rural vibe: it’s based on the “Legends” map from version 1.23 and has been continuously updated since then.ICRF map for version 1.62; the only addition is the ‘Coach’ DLC.There are no other changes or fixes; this is a continuation of ICRF 1.61.The ‘Coach’ DLC is required for version 1.62.4.2. For versions 1.62.3.3 and 1.62.3.2, please test it yourself, as the ‘Coach’ DLC was indeed released for those versions as well.This map supports configurations both without any DLC and with all DLCs installed.",
+    "sourceUrl": "https://www.ets2world.com/icrf-reworked-map-v1-62-ets2/",
+    "timestamp": "2026-12-19T04:25:11Z"
+  },
+  {
+    "id": "https___www_ets2world_com_deep_light_2_2_0_dlss_fsr_and_a_real_sky_free_core_1_62_ets2_",
+    "name": "Deep Light 2 2 0 Dlss Fsr And A Real Sky Free Core 1 62 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.62",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/q22hhlqtdqvy/DeepLight-2.2.0.zip.html",
+    "modsfileUrl": "https://modsfile.com/q22hhlqtdqvy/DeepLight-2.2.0.zip.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/Deep-Light-2.2.0-–-DLSS-FSR-and-a-real-sky-free-Core-1.62-ETS2-3.jpg",
+    "description": "Deep Light 2.2.0 – DLSS, FSR and a real sky (free Core) 1.62 ETS2\n\nIMPORTANT: THIS IS NOT A NORMAL .SCS MOD. DO NOT PUT IT IN THE MOD FOLDER AND DO NOT ENABLE IT IN MOD MANAGER. Unzip it anywhere and run Install.bat: it installs Deep Light into the game folder for you.\n\nDeep Light is a graphics add-on for Euro Truck Simulator 2 and American Truck Simulator. It is not a texture pack and not a ReShade preset: it relights the whole game.\n\nDeep Light Core is free for life, with no account and no key:DLSS, DLAA and FSR: a sharper picture and more FPSA real sky with sun rays and lens flareDriver motion: in the cab your body moves with the truck when you brake, turn and hit bumps (ETS2)A filmic tone curve: sunlit roads stay grey and the sky stays blueColour grade, basic PBR lighting and sharpe...",
+    "sourceUrl": "https://www.ets2world.com/deep-light-2-2-0-dlss-fsr-and-a-real-sky-free-core-1-62-ets2/",
+    "timestamp": "2026-12-19T04:25:12Z"
+  },
+  {
+    "id": "https___www_ets2world_com_van_den_bosch_combo_pack_v1_0_ets2_",
+    "name": "Van Den Bosch Combo Pack V1 0 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.59",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/o0fl0gp9kuv3/Collection_2027_No12_-_Van_Den_Bosch___40_Traffic_Trafico__41_.zip.html",
+    "modsfileUrl": "https://modsfile.com/o0fl0gp9kuv3/Collection_2027_No12_-_Van_Den_Bosch___40_Traffic_Trafico__41_.zip.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/Van-Den-Bosch-Combo-Pack-v1.0-ETS2-1.jpg",
+    "description": "Van Den Bosch Combo Pack v1.0 ETS2\n\nIncludes the following skins:1 skin for the DAF 105XF traffic truck1 skin for the Volvo FH3 traffic truck1 skin for the Volvo FH3 rigid traffic truck1 skin for the SCS box traffic trailer1 skin for the Feldbinder KIP 60 traffic trailer\n\nVan den Bosch, formerly known as Van den Bosch Transporten, is a Dutch multinational company specializing in the logistics and transport of bulk goods. Operating under the motto “The Supply Changer in Bulk,” the company is headquartered in Erp, the Netherlands, and has a presence across Europe, Africa, and the Middle East.\n\nThe company transports dry and liquid bulk goods using tankers and silos. Its customers include the food industry, for products such as oils, juices, chocolate, and flour, as well as the chemical an...",
+    "sourceUrl": "https://www.ets2world.com/van-den-bosch-combo-pack-v1-0-ets2/",
+    "timestamp": "2026-12-19T04:25:14Z"
+  },
+  {
+    "id": "https___www_ets2world_com_tr_license_plate_rework_v1_0_ets2_",
+    "name": "Tr License Plate Rework V1 0 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.61",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/7g21yxoiuj22/TR_License_Plate_Rework.scs.html",
+    "modsfileUrl": "https://modsfile.com/7g21yxoiuj22/TR_License_Plate_Rework.scs.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/TR-License-Plate-Rework-v1.0-ETS2-3.jpg",
+    "description": "TR License Plate Rework v1.0 ETS2\n\nTR License Plate Rework replaces vehicle license plates across Turkey (covering all province codes from 01 to 81) in Euro Truck Simulator 2 with high resolution, realistic Turkish plates.\n\nFeatures:High resolution (1024×256) plate textures featuring the “TR” country code, the Turkish flag, and the TÜVTÜRK vehicle inspection stickerRealistic Turkish license plate font based on DIN 1451 (APP bold style)Support for all province codes (01–81) within AI trafficSpecialized plates for civilian vehicles, trucks/trailers, intercity buses, IETT Metrobus, 112 emergency ambulances, traffic police, and fire department vehiclesFully compatible with the “Road to the Black Sea” DLC map locations (Istanbul, Edirne, Tekirdağ)Clean, error free game log\n\nGame versions: 1....",
+    "sourceUrl": "https://www.ets2world.com/tr-license-plate-rework-v1-0-ets2/",
+    "timestamp": "2026-12-19T04:25:15Z"
+  },
+  {
     "id": "https___www_ets2world_com_verified_speed_limits_2026_v1_4_ets2_",
     "name": "Verified Speed Limits 2026 V1 4 Ets2",
     "category": "ETS2 Mod",
