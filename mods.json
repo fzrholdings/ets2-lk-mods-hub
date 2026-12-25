@@ -1,5 +1,44 @@
 [
   {
+    "id": "https___www_ets2world_com_road_trip_engine_sound_pack_ford_ram_dodge_v0_9_0_atsroad_trip_engine_soun",
+    "name": "Road Trip Engine Sound Pack Ford Ram Dodge V0 9 0 Atsroad Trip Engine Sound Pack Ford Ram Dodge V0 9 0",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.62",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/2xtwkpt22h60/Road_Trip_Engine_Sound_Pack_Ford_RAM___Dodge.zip.html",
+    "modsfileUrl": "https://modsfile.com/2xtwkpt22h60/Road_Trip_Engine_Sound_Pack_Ford_RAM___Dodge.zip.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/Road-Trip-Engine-Sound-Pack-–-Ford-RAM-Dodge-v0.9.0-ATS.jpeg",
+    "description": "Road Trip Engine Sound Pack – Ford, RAM & Dodge v0.9.0 ATS\n\nWhat’s in the pack?We reworked all eight original SCS engine sound banks and created three additional mixes for the bonus engines. We fine-tuned the pitch and volume of the samples across the rev range, worked on the transitions between them, and shaped how each engine responds as you get on and off the throttle.Each car also has its own EQ and volume settings for the interior and exterior, so you’ll hear the difference from behind the wheel, too.Six extra engine options at the workshopYou’ll find all six engines and four matching transmissions in the in-game workshop. The stock engines and transmissions are still there, too.\n\nFordCrown Victoria – 4.6L V8 Custom. Stock performance, a little less restraint in the exhaust departm...",
+    "sourceUrl": "https://www.ets2world.com/road-trip-engine-sound-pack-ford-ram-dodge-v0-9-0-atsroad-trip-engine-sound-pack-ford-ram-dodge-v0-9-0/",
+    "timestamp": "2026-12-25T18:34:40Z"
+  },
+  {
+    "id": "https___www_ets2world_com_arnooks_container_pack_v13_ets2_",
+    "name": "Arnooks Container Pack V13 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.59",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/qfgmoew6ulz2/Arnooks_Container_Pack_V22.zip.html",
+    "modsfileUrl": "https://modsfile.com/qfgmoew6ulz2/Arnooks_Container_Pack_V22.zip.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2022/08/Arnooks-Container-Pack-v22-ETS2.jpeg",
+    "description": "Arnook’s Container Pack v22 ETS2\n\nFull compatibility with the SCS, Krone, VAK V-Slider & Schmitz S.CF chassis configurations (HCT, B-Link, singles, doubles, flatbeds, etc… everything that uses 20ft, 2x20fts, 45fts and/or 40fts)Available in the freight Market & for owned trailersAbout the 45ft containers : you can only use them if you own one of the two new dedicated 45ft chassis available (new variants for the SCS chassis), they are NOT available for the freight marketThe skin-selection is made randomly by the game (same system as SCS’s original containers)All container variants in trafficSupports both default & custom dedicated cargos:Default cargos: just use the same cargos as you usually do and the default skins will be replaced by mineDedicated cargos:search for “Box Container SC” O...",
+    "sourceUrl": "https://www.ets2world.com/arnooks-container-pack-v13-ets2/",
+    "timestamp": "2026-12-25T18:34:42Z"
+  },
+  {
+    "id": "https___www_ets2world_com_paul_imming_accessory_pack_for_scania_pgr_series_v1_0_ets2_",
+    "name": "Paul Imming Accessory Pack For Scania Pgr Series V1 0 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.59",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/mm5xz3rj2b86/Paul_Imming_Accessory_Pack_for_Scania_PGR_Series.scs.html",
+    "modsfileUrl": "https://modsfile.com/mm5xz3rj2b86/Paul_Imming_Accessory_Pack_for_Scania_PGR_Series.scs.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/Paul-Imming-Accessory-pack-for-Scania-PGR-Series-v1.0-ETS2.jpeg",
+    "description": "Paul Imming Accessory pack for Scania PGR Series v1.0 ETS2\n\nThis mod adds a couple accessories to be able to replicate the Scania R520 owned by Paul Imming using the Scania PGR series.\n\nMods required to work:Scania PGR SeriesLightpack by JUseeTV\n\nSquare lightboxHypro bullbar w/ Sarox 9s and lightboxStepsStacks and airbarFueltanksConvoy pars rear mudflaps w/ splashset for parlok fendersRear bumperFlat backwallFront blindspot cameraAirhornsSunvisorSkin",
+    "sourceUrl": "https://www.ets2world.com/paul-imming-accessory-pack-for-scania-pgr-series-v1-0-ets2/",
+    "timestamp": "2026-12-25T18:34:49Z"
+  },
+  {
     "id": "https___www_ets2world_com_realistic_weather_lighting_v3_0_ats_",
     "name": "Realistic Weather Lighting V3 0 Ats",
     "category": "ETS2 Mod",
