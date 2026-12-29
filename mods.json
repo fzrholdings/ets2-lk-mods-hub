@@ -1,5 +1,57 @@
 [
   {
+    "id": "https___www_ets2world_com_german_regions_promods_rc_v1_8_ets2_",
+    "name": "German Regions Promods Rc V1 8 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.62",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/20nikntxeovo/German_Regions_ProMods_RC_v1.8..zip.html",
+    "modsfileUrl": "https://modsfile.com/20nikntxeovo/German_Regions_ProMods_RC_v1.8..zip.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/German-Regions-ProMods-RC-v1.8-ETS2-1.jpeg",
+    "description": "German Regions – ProMods RC v1.8 ETS2\n\nRoad connection between German Regions and ProMods.\n\nThis is first release. Im aware of some bugs and im working on fixing them.Connects both maps around Hanover, Kassel and northern GermanyIncludes the Rhineland Map – ProMods RC by hi sora\n\nRequirements:ETS2 1.62ProMods 2.85German Regions 1.0.4\n\nLoad order (top to bottom):1. German Regions – ProMods RC2. German Regions3. ProMods",
+    "sourceUrl": "https://www.ets2world.com/german-regions-promods-rc-v1-8-ets2/",
+    "timestamp": "2026-12-29T06:26:24Z"
+  },
+  {
+    "id": "https___www_ets2world_com_sisu_r_c_series_v1_62_ets2_",
+    "name": "Sisu R C Series V1 62 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.62",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/o92pbxwu7rdq/unzip_Sisu_R___C-series_v1.62.zip.html",
+    "modsfileUrl": "https://modsfile.com/o92pbxwu7rdq/unzip_Sisu_R___C-series_v1.62.zip.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/08/sisu-r-a-c-series-v1.60-ets2-1-1.jpg",
+    "description": "Sisu R & C-series v1.62 ETS2\n\nFeatures:Standalone2 cabins6 chassis2 positions of the saddle8 EngineRealistic engine sounds from Kriechbaum8 TransmissionsMany options for tuning and accessories",
+    "sourceUrl": "https://www.ets2world.com/sisu-r-c-series-v1-62-ets2/",
+    "timestamp": "2026-12-29T06:26:29Z"
+  },
+  {
+    "id": "https___www_ets2world_com_real_traffic_density_and_ratio_v1_62a_ets2_",
+    "name": "Real Traffic Density And Ratio V1 62A Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.62",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/z0r15hb33mc6/Real_Traffic_Density_and_Ratio_v1.62a.scs.html",
+    "modsfileUrl": "https://modsfile.com/z0r15hb33mc6/Real_Traffic_Density_and_Ratio_v1.62a.scs.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/Real-Traffic-Density-and-Ratio-v1.62a-ETS2.jpeg",
+    "description": "Real Traffic Density and Ratio v1.62a ETS2\n\nTime-Based Traffic Variability4:00–10:00 & 15:00–20:00 → Density changes every 30 minutes10:00–15:00 & 20:00–4:00 → Changes hourlyPeak traffic at 8:30 and 17:00 simulates rush hour conditions\n\nIntelligent Vehicle SpawningIncreased cars and buses in citiesMore trucks on highwaysBalanced distribution for immersive realism\n\nSmart Traffic Light BehaviorLonger green lights at busy intersectionsImproved semaphore timing at construction zonesGlobal yellow light duration extended to 3 seconds\n\nOptimized for g_traffic = 1Mod finely tuned for default traffic settingIncreasing this value may disrupt balance and realism",
+    "sourceUrl": "https://www.ets2world.com/real-traffic-density-and-ratio-v1-62a-ets2/",
+    "timestamp": "2026-12-29T06:26:33Z"
+  },
+  {
+    "id": "https___www_ets2world_com_realistic_winter_coach_man_lions_coach_v0_5_ets2_",
+    "name": "Realistic Winter Coach Man Lions Coach V0 5 Ets2",
+    "category": "ETS2 Mod",
+    "gameVersion": "1.59",
+    "author": "ETS2World",
+    "downloadUrl": "https://modsfile.com/0id2k3u21xrg/Realistic_Winter_Coach_-_MAN_Lions_Coach_v0.5.scs.html",
+    "modsfileUrl": "https://modsfile.com/0id2k3u21xrg/Realistic_Winter_Coach_-_MAN_Lions_Coach_v0.5.scs.html",
+    "imageUrl": "https://www.ets2world.com/wp-content/uploads/2026/12/Realistic-Winter-Coach-MAN-Lions-Coach-v0.5-ETS2-1.jpeg",
+    "description": "Realistic Winter Coach – MAN Lions Coach v0.5 ETS2\n\nThis modification adds a detailed 3D winter accessory to the MAN Lion’s Coach from the Coaches DLC, designed for players who love realistic winter driving. It covers the coach with natural accumulated snow, frozen ice, icicles and frozen water streaks across the body, windows, roof and mirrors.\n\nThree-dimensional snow and ice accumulationRealistic icicles and frozen water streaksSnow-covered roof, mirrors and body panelsCompatible with different paint jobs and skinsRemovable winter accessory (can be installed or removed in the garage)Installed via the accessory slot near the left rear-view mirror (originally used for the left flag)2 paint jobs: Realistic Winter Coaches – Heavy (Custom Color)Bus: RWC Heavy – Closed doors and RWC Heavy –...",
+    "sourceUrl": "https://www.ets2world.com/realistic-winter-coach-man-lions-coach-v0-5-ets2/",
+    "timestamp": "2026-12-29T06:26:35Z"
+  },
+  {
     "id": "https___www_ets2world_com_more_coach_jobs_v1_3_ets2_",
     "name": "More Coach Jobs V1 3 Ets2",
     "category": "ETS2 Mod",
